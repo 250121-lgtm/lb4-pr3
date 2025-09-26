@@ -1,0 +1,21 @@
+#include <iostream>
+int main() {
+using namespace std;
+    int n1, n2, n3;
+
+    std::cout << "Enter three numbers: ";
+    std::cin >> n1 >> n2 >> n3;
+
+    int Largest;
+    if (n1 > n2 && n1 > n3) {
+        Largest = n1;
+    }
+    else if (n2 > n3 && n2 > n1) {
+        Largest = n2;
+    }
+    else if (n3 > n1 && n3 > n2) {
+        Largest = n3;
+    }
+    cout << Largest << "Is the largest" << endl ;
+    return 0;
+}
